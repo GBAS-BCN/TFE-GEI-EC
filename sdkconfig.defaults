@@ -1,0 +1,2 @@
+# CST816D modules may not support the optional CST816S product-ID read.
+CONFIG_ESP_LCD_TOUCH_CST816S_DISABLE_READ_ID=y
