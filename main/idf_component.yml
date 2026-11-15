@@ -1,0 +1,9 @@
+## IDF Component Manager Manifest File
+dependencies:
+  ## Required IDF version
+  idf:
+    version: '>=5.1.0'
+  ## GC9A01 240x240 Circular SPI LCD Display Driver
+  espressif/esp_lcd_gc9a01: '^2.0.4'
+  ## CST816D / CST816S Capacitive Touch Controller Driver
+  espressif/esp_lcd_touch_cst816s: '^1.1.2'
